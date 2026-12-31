@@ -73,7 +73,9 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Basic: Basic.md 
+  - Basic: Basic.md
+  - Deployment:
+    - AWS:  aws-deployment.md
 
 copyright: |
   &copy; 2026

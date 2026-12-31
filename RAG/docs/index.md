@@ -1,10 +1,16 @@
 # RAG
 
-R => Retrive (FIND USEFUL RESPONSE)
-A => Augument(Add it to AI knowlegde)
-G => Genrate (Create a better resposnse)
+- R => Retrive (FIND USEFUL RESPONSE)
+- A => Augument(Add it to AI knowlegde)
+- G => Genrate (Create a better resposnse)
 
 ---
+
+## RAG Framworks
+
+- LangChain and LangGraph
+- LlamaIndex
+- Haystack
 
 ## Encoding decording
 
@@ -21,10 +27,10 @@ will cover later
 
 2. Generative component
 
-Reterival data pass to generative model and give the final response
+    Reterival data pass to generative model and give the final response
 
-- FiD (fusion in decoder) slow,complex, focuss in decoding, reterive and genrate seprateHigh Qulaity
-- FiE (Fusion-in-Encoder) fast,simple, fussion happening at encoding befor dead, reterive and genrate togather, Quick reponse genrate
+    - FiD (fusion in decoder) slow,complex, focuss in decoding, reterive and genrate seprateHigh Qulaity
+    - FiE (Fusion-in-Encoder) fast,simple, fussion happening at encoding befor dead, reterive and genrate togather, Quick reponse genrate
 
 ## indexing
 
